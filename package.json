@@ -38,7 +38,7 @@
     "ai": "^5.0.108",
     "clsx": "^2.1.1",
     "drizzle-kit": "^0.31.8",
-    "drizzle-orm": "^0.45.1",
+    "drizzle-orm": "^0.45.2",
     "langchain": "^1.2.6",
     "lucide-react": "^0.560.0",
     "nanoid": "^5.1.6",
